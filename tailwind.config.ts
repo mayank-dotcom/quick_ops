@@ -1,0 +1,62 @@
+import type { Config } from "tailwindcss";
+
+const twConfig: Config = {
+  content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
+  theme: {
+    extend: {
+      colors: {
+        canvas: "var(--bg-canvas)",
+        surface: "var(--bg-surface)",
+        soft: "var(--bg-soft)",
+        elevated: "var(--bg-elevated)",
+        hover: "var(--bg-hover)",
+        active: "var(--bg-active)",
+        selected: "var(--bg-selected)",
+        line: "var(--line)",
+        "line-strong": "var(--line-strong)",
+        "line-subtle": "var(--line-subtle)",
+        ink: "var(--ink-primary)",
+        "ink-2": "var(--ink-secondary)",
+        "ink-muted": "var(--ink-muted)",
+        "ink-disabled": "var(--ink-disabled)",
+        "ink-on-accent": "var(--ink-on-accent)",
+        accent: "var(--accent)",
+        "accent-hover": "var(--accent-hover)",
+        "accent-active": "var(--accent-active)",
+        "accent-text": "var(--accent-text)",
+        "accent-subtle": "var(--accent-subtle)",
+        brand: "var(--brand)",
+        "brand-hover": "var(--brand-hover)",
+        "brand-soft": "var(--brand-soft)",
+        "brand-border": "var(--brand-border)",
+        "brand-ink": "var(--brand-ink)",
+        ok: "var(--ok)",
+        "ok-subtle": "var(--ok-subtle)",
+        "ok-text": "var(--ok-text)",
+        warn: "var(--warn)",
+        "warn-subtle": "var(--warn-subtle)",
+        "warn-text": "var(--warn-text)",
+        err: "var(--err)",
+        "err-subtle": "var(--err-subtle)",
+        "err-text": "var(--err-text)",
+        info: "var(--info)",
+        "info-subtle": "var(--info-subtle)",
+        "info-text": "var(--info-text)",
+      },
+      borderRadius: {
+        ctrl: "var(--radius-control)",
+        card: "var(--radius-card)",
+        overlay: "var(--radius-overlay)",
+        badge: "var(--radius-badge)",
+      },
+      boxShadow: {
+        "ui-sm": "var(--shadow-sm)",
+        "ui-md": "var(--shadow-md)",
+        "ui-lg": "var(--shadow-lg)",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default twConfig;
